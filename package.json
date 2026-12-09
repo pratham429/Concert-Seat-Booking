@@ -1,0 +1,16 @@
+{
+  "name": "concert-seat-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Concert Seat Booking service with atomic seat holds, automatic expiration, and concurrency-safe checkout.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "npx concurrently -n API,WEB -c blue,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
